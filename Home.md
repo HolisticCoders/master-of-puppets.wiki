@@ -1,7 +1,7 @@
 Before anything, Icarus is still a really young project and is _not_ ready for production.
 That being said, apart from it missing a GUI and some feature, it already works.
 
-To get started simply clone this repo in your maya scripts folder.
+To get started simply download the `dev` branch in your maya scripts folder.
 
 Then, in your script editor enter this:
 ```python
