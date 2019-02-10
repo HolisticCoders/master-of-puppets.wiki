@@ -13,4 +13,6 @@ Make sure the folder you copied/cloned there is named `icarus`.
 Now copy the `usersetup.py` located in the `icarus` directory at the root of the scripts directory.
 If you already have one, just copy its content at the end of the existing one.
 
-You should be good to go!
+Next time you start Maya, you should be able to open Icarus from here:
+
+![1549838253784](assets/Home/1549838253784.png)
