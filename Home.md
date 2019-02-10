@@ -15,4 +15,4 @@ If you already have one, just copy its content at the end of the existing one.
 
 Next time you start Maya, you should be able to open Icarus from here:
 
-![1549838253784](assets/Home/1549838253784.png)
+![1549838253784](images/1549838253784.png)
