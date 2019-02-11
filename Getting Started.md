@@ -19,13 +19,48 @@ When you create a module, some nodes will be automatically created:
 
 ![1549841406099](images/1549841406099.png)
 
-Modules can be parented by dragging them under a joint:
+## Modifying modules
+
+Most modules will have settings that can be changed through the `Module Panel`. Things like the name and side of a module can be set here as well as some custom settings specific to some modules.
+
+Modules can be parented by dragging them under a joint. This will update the joint hierarchy accordingly.
+
+> Changing the joint hierarchy manually isn't a good idea unless you know exactly what you are doing.
+> If you do, expect bugs.
 
 ![4xqOrOM7Ro](images/4xqOrOM7Ro.gif)
+
+The deform joints have two roles:
+
+* They compose your deforming skeleton. meaning you should _only_ be skinning to these joints and nothing else.
+
+  > This is the skeleton you will be exporting to your game engine.
+
+
+* They also act as your placement guides, which will be used to build the module
+  > This means that you can skin your model before building the rig if you want to test your joint placement.
+
+  > Some modules (like the legs) have placement locators in addition to the deform joints. This is done to avoid adding unnecessary joints to the skeleton. These locators are parented under the module's group.  
+
+# Building the rig
+
+Once you're happy with your joint placement, you can simply click the `Build rig` button to build the rig.
+Your file gets automatically incremented and saved before the build.
+
+If you need to add/modify/delete modules you will need to go back to the unbuild the rig before that. this is done with the `Unbuild Rig` button. This will automatically reset all the controllers to their default state to bring back your rig in its original pose. Just like the build, this increments and saves your file.
+
+> If you get an error during the build or unbuild, you can re-open the last file. You might be able to troubleshoot the error yourself but if you can't, just open an issue and we'll help you out!
+
+# Publishing the rig
+
+Once the rig is done, you can publish it using the `Publish Rig` button. This will make the rig ready for animation by locking, hiding, setting default values, etc.
+
+The file will get incremented/saved before the publish and saved in a `release` folder after the publish is over. This is the file you should use for animation.
+
+# Misc
 
 The Modules Tree can get filled up really quickly, toggling "Show Colors" on can bring some visual clarity.
 This simply colors a module and its joints with a random color
 
 ![1549839146616](images/1549839146616.png)
 
-Most modules will have settings that can be changed through the `Module Panel`. Things like the name and side of a module can be set here as well as some custom settings specific to some modules.
