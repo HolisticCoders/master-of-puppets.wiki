@@ -5,3 +5,7 @@
   * [Arm](https://github.com/HolisticCoders/icarus/wiki/Arm)
   * [Biped Leg](https://github.com/HolisticCoders/icarus/wiki/BipedLeg)
   * [Quadruped Leg](https://github.com/HolisticCoders/icarus/wiki/QuadrupedLeg)
+  * [Spine](https://github.com/HolisticCoders/icarus/wiki/Spine)
+  * [Rivet](https://github.com/HolisticCoders/icarus/wiki/Rivet)
+  * [Corrective](https://github.com/HolisticCoders/icarus/wiki/Corrective)
+
