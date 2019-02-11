@@ -8,4 +8,7 @@
   * [Spine](https://github.com/HolisticCoders/icarus/wiki/Spine)
   * [Rivet](https://github.com/HolisticCoders/icarus/wiki/Rivet)
   * [Corrective](https://github.com/HolisticCoders/icarus/wiki/Corrective)
+* [Controller Shapes](https://github.com/HolisticCoders/icarus/wiki/ControllerShapes)
+* [Attributes](https://github.com/HolisticCoders/icarus/wiki/Attributes)
+* [Custom Scripts](https://github.com/HolisticCoders/icarus/wiki/CustomScripts)
 
