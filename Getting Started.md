@@ -42,7 +42,7 @@ The deform joints have two roles:
 
   > Some modules (like the legs) have placement locators in addition to the deform joints. This is done to avoid adding unnecessary joints to the skeleton. These locators are parented under the module's group.  
 
-# Building the rig
+## Building the rig
 
 Once you're happy with your joint placement, you can simply click the `Build rig` button to build the rig.
 Your file gets automatically incremented and saved before the build.
@@ -51,13 +51,13 @@ If you need to add/modify/delete modules you will need to go back to the unbuild
 
 > If you get an error during the build or unbuild, you can re-open the last file. You might be able to troubleshoot the error yourself but if you can't, just open an issue and we'll help you out!
 
-# Publishing the rig
+## Publishing the rig
 
 Once the rig is done, you can publish it using the `Publish Rig` button. This will make the rig ready for animation by locking, hiding, setting default values, etc.
 
 The file will get incremented/saved before the publish and saved in a `release` folder after the publish is over. This is the file you should use for animation.
 
-# Misc
+## Misc
 
 The Modules Tree can get filled up really quickly, toggling "Show Colors" on can bring some visual clarity.
 This simply colors a module and its joints with a random color
