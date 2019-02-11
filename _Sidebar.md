@@ -11,4 +11,5 @@
 * [Controller Shapes](https://github.com/HolisticCoders/icarus/wiki/ControllerShapes)
 * [Attributes](https://github.com/HolisticCoders/icarus/wiki/Attributes)
 * [Custom Scripts](https://github.com/HolisticCoders/icarus/wiki/CustomScripts)
+* [Parent Spaces](https://github.com/HolisticCoders/icarus/wiki/ParentSpaces)
 
