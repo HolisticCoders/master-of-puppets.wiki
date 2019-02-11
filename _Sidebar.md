@@ -1,4 +1,4 @@
-* [Installation](https://github.com/HolisticCoders/icarus/wiki/Installation)
+* [Installation](https://github.com/HolisticCoders/icarus/wiki)
 * [Getting Started](https://github.com/HolisticCoders/icarus/wiki/GettingStarted)
 * Modules
   * [Chain](https://github.com/HolisticCoders/icarus/wiki/Chain)
