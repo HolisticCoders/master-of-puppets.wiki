@@ -1,6 +1,6 @@
 The chain module is you basic FK chain. 
 
-Here are its settings:
+Here are its settings:  
 
 ![1549897169059](assets/Chain/1549897169059.png)
 
