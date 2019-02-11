@@ -3,4 +3,4 @@
 * Modules
   * [Chain](https://github.com/HolisticCoders/icarus/wiki/Chain)
   * [Arm](https://github.com/HolisticCoders/icarus/wiki/Arm)
-
+  * [Biped Leg](https://github.com/HolisticCoders/icarus/wiki/BipedLeg)
