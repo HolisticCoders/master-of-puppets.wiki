@@ -7,7 +7,7 @@ The Quadruped Leg is very similar to the Biped leg but has a few differences:
 
 Here's a gif showing the setup:
 
-TODO: add the gif.
+![quadruped-leg-demo](assets/QuadrupedLeg/quadruped-leg-demo.gif)
 
 I realize this would make more sense with an actual model. I'll update the gifs in the future.
 
