@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Creating modules
 
 The first time you open Icarus, you should see something like this:

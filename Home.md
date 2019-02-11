@@ -1,5 +1,3 @@
-# Installation
-
 To install Icarus, grab the [latest release](https://github.com/HolisticCoders/icarus/releases) (or clone the repo) in your Maya scripts folder.
 
 Usually located in:
