@@ -2,4 +2,5 @@
 * [Getting Started](https://github.com/HolisticCoders/icarus/wiki/GettingStarted)
 * Modules
   * [Chain](https://github.com/HolisticCoders/icarus/wiki/Chain)
+  * [Arm](https://github.com/HolisticCoders/icarus/wiki/Arm)
 
